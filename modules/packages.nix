@@ -22,8 +22,10 @@
     # Ghostty, alacritty is your fallback way back in.
     alacritty
 
-    # ── Editors ──────────────────────────────────────────────────────────────
+    # ── DEV Environment ───────────────────────────────────────────────────────
     vscodium   # VS Code without Microsoft telemetry (open source build)
+    nodejs_24
+    pnpm
 
     # ── Shell Utilities ───────────────────────────────────────────────────────
     wget       # command-line file downloader
@@ -85,10 +87,5 @@
     trayscale
     rustdesk-flutter
     obsidian
-    # logseq
-
-    # Dev environment
-    nodejs_24
-    pnpm
     ];
 }

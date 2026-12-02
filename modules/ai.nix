@@ -7,7 +7,8 @@
 
   environment.systemPackages = with pkgs; [
     
-    
+    # ── AI ────────────────────────────────────────────────────────────────────
+    chatgpt
 
     # ── n8n ───────────────────────────────────────────────────────────────────
     # Workflow automation platform. Run on demand with: n8n start
