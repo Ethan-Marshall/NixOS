@@ -38,7 +38,6 @@
     # ── Version Control / Dev ─────────────────────────────────────────────────
     gh             # GitHub CLI — create PRs, manage issues, auth, etc.
     github-desktop # GUI GitHub client for visual diff and branch management
-    gnome-keyring
     
     # ── File Manager ─────────────────────────────────────────────────────────
     nemo               # GTK file manager (Cinnamon's file manager, runs standalone)
@@ -75,7 +74,8 @@
     # `pkgs.stdenv.hostPlatform.system` resolves to "x86_64-linux" on your machine,
     # which selects the correct pre-built binary for your architecture.
     inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
-    
+    brave-origin
+
     # ── XWayland ──────────────────────────────────────────────────────────────
     # XWayland-satellite manages XWayland as a standalone service under Niri.
     # Niri does not handle XWayland internally like Hyprland/Sway do, so this
@@ -85,6 +85,10 @@
     trayscale
     rustdesk-flutter
     obsidian
-#    logseq
+    # logseq
+
+    # Dev environment
+    nodejs_24
+    pnpm
     ];
 }
