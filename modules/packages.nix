@@ -38,7 +38,8 @@
     # ── Version Control / Dev ─────────────────────────────────────────────────
     gh             # GitHub CLI — create PRs, manage issues, auth, etc.
     github-desktop # GUI GitHub client for visual diff and branch management
-
+    gnome-keyring
+    
     # ── File Manager ─────────────────────────────────────────────────────────
     nemo               # GTK file manager (Cinnamon's file manager, runs standalone)
     nemo-fileroller    # adds right-click compress/extract to Nemo via File Roller

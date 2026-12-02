@@ -4,6 +4,9 @@
 * stylelint-disable at-rule-no-unknown
 */
 
+/* App-scoped CSS of enabled community GTK extensions; Noctalia maintains this file. */
+@import url("noctalia-extensions.css");
+
 @define-color accent_color #79dfd8;
 @define-color accent_bg_color #79dfd8;
 @define-color accent_fg_color #0d2120;
@@ -95,13 +98,13 @@
     --sidebar-backdrop-color: @window_bg_color;
     --sidebar-border-color: @window_bg_color;
 
-    --warning-bg-color: #471f97;
-    --warning-fg-color: #e0d6f5;
+    --warning-bg-color: #433363;
+    --warning-fg-color: #b396f1;
     --warning-color: #a587e1;
 
     --success-color: #8958d7;
-    --success-bg-color: #351468;
-    --success-fg-color: #e2d6f5;
+    --success-bg-color: #3b2460;
+    --success-fg-color: #ad7fff;
     
     --shade-color: rgba(0, 0, 0, 0.36);
 }

@@ -91,19 +91,20 @@
   # ── Git ─────────────────────────────────────────────────────────────────────
   # Sets global git config at the system level. This writes to /etc/gitconfig.
   # The email here is a GitHub no-reply address for commit privacy.
+  
+  services.gnome.gnome-keyring.enable = true;
+  security.pam.services.sddm.enableGnomeKeyring = true;
+
   programs.git = {
     enable = true;
-    config = [
-      {
-        user = {
-          name  = "Ethan Marshall";
-          email = "113003659+Ethan-Marshall@users.noreply.github.com";
-        };
-        init = {
-          defaultBranch = "main";
-        };
-      }
-    ];
+    package = pkgs.gitFull;
+    config = {
+      user = {
+        name = "Ethan Marshall";
+        email = "113003659+Ethan-Marshall@users.noreply.github.com";
+      };
+      credential.helper = "libsecret";
+    };
   };
 
   # ── Home Manager ────────────────────────────────────────────────────────────
