@@ -48,11 +48,6 @@
   # boot, before your real root filesystem is mounted. It handles early tasks
   # like unlocking LUKS encrypted drives.
   #
-  # Using the systemd-based initrd (stage 1) instead of the legacy shell-script
-  # based one. The systemd initrd is more featureful and required for TPM2.
-  boot.initrd.systemd.enable = true;
-  # Suppress initrd's own boot messages for a quiet boot experience.
-  boot.initrd.verbose = false;
   # Enable TPM2 support in the initrd so the LUKS drives can be auto-unlocked
   # by the TPM chip on boot (see enrollment command below).
   boot.initrd.systemd.tpm2.enable = true;

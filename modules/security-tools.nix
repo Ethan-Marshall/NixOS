@@ -32,7 +32,7 @@
     ghidra-extensions.ret-sync
     ghidra-extensions.findcrypt
     ghidra-extensions.machinelearning
-    ghidra-extensions.ghidra-firmware-utils    
+    # ghidra-extensions.ghidra-firmware-utils    
     binutils       # GNU binary utilities: objdump, readelf, nm, strings, etc.
     #              # (often already present; good to declare explicitly)
 
